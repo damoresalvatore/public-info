@@ -1,0 +1,18 @@
+game_id,time_utc,hero_name,hero_race,hero_mmr,region,account,villain_name,villain_race,villain_mmr,map,duration_sec,outcome,off_race,hero_mmr_after,grade,grade_score,sq,supply_block_sec,avg_supply_cushion,workers_built,army_efficiency,spending_ratio,income_vs_opponent,avg_unspent,race_mechanic_rate
+7973,2026-12-01T17:54:03Z,UpATree,Terran,4799,EU,UpATree EU,Atirador,Zerg,4853,Rorschach LE,564,L,0,4779,C-,34.9,132.1,70,14.9,63,2.1,0.2142,69.6,295.9,0.74
+7974,2026-12-01T18:03:15Z,UpATree,Terran,4779,EU,UpATree EU,werdi,Protoss,4666,Washout LE,447,L,0,4754,B-,54.9,111.3,80,17.2,51,1.11,0.3143,84.3,423.4,1.21
+7975,2026-12-01T18:16:11Z,UpATree,Terran,4754,EU,UpATree EU,MTheGreat,Protoss,4726,Sanctuary III LE,747,L,0,4732,C+,45.2,262.6,50,24.7,72,1.16,0.2588,78.8,514,0.8
+7976,2026-12-01T18:22:34Z,UpATree,Terran,4732,EU,UpATree EU,MTheGreat,Protoss,4749,At Eternity's Edge LE,313,L,0,4711,D,21,33,40,12,26,1.03,0.2797,76.6,266.6,0.38
+7977,2026-12-01T18:33:58Z,UpATree,Terran,4711,EU,UpATree EU,Adnap,Terran,4815,At Eternity's Edge LE,520,W,0,4735,B,66.4,254,70,10.5,65,2.07,0.1823,99.5,348.9,0.81
+7978,2026-12-01T18:49:15Z,UpATree,Terran,4735,EU,UpATree EU,Nishihi,Zerg,4916,Sanctuary III LE,684,W,0,4762,B-,57.5,303.3,60,17.6,72,1.91,0.2214,91.3,472,0.79
+7979,2026-12-01T18:57:32Z,UpATree,Terran,4762,EU,UpATree EU,Jezal,Protoss,5426,Sanctuary III LE,249,L,0,4756,C-,36.9,-5.2,30,9.9,25,4,0.2376,78.8,173.8,0.48
+7980,2026-12-01T18:58:26Z,UpATree,Terran,4756,EU,UpATree EU,wert,Terran,4405,Rorschach LE,1,W,0,4768,,,,,,,,,,,
+7981,2026-12-01T19:08:01Z,UpATree,Terran,4768,EU,UpATree EU,MTheGreat,Protoss,4783,Sanctuary III LE,555,W,0,4790,C+,46.2,169,50,14.3,47,1.56,0.2395,88.6,376.1,0.76
+7982,2026-12-01T19:20:42Z,UpATree,Terran,4790,EU,UpATree EU,llllllllllll,Zerg,4413,At Eternity's Edge LE,624,W,0,4802,B-,57.9,332.7,80,16.7,67,1.71,0.2402,93,554.9,0.96
+7983,2026-12-01T19:28:37Z,UpATree,Terran,4802,EU,UpATree EU,HitEdgy,Terran,5045,Rainfall LE,377,L,0,4787,D,23.6,-19.8,20,18.2,32,0.7,0.4734,100.3,369.4,0.32
+7984,2026-12-01T19:43:06Z,UpATree,Terran,4787,EU,UpATree EU,Adnap,Terran,4937,Old Sun Temple LE,833,W,0,4813,B-,57,357.7,80,20.7,77,1.07,0.2488,122.4,505.4,0.58
+7985,2026-12-01T19:56:16Z,UpATree,Terran,4813,EU,UpATree EU,MTheGreat,Protoss,4772,Washout LE,536,W,0,4833,B+,69.7,244.8,100,9.4,56,1.46,0.2311,105.9,441.4,0.9
+7986,2026-12-01T20:10:31Z,UpATree,Terran,4833,EU,UpATree EU,illia,Protoss,4787,Rainfall LE,640,L,0,4811,C+,45.2,204.7,80,23.2,53,1.16,0.2194,83.1,377.4,0.75
+7987,2026-12-01T20:22:57Z,UpATree,Terran,4811,EU,UpATree EU,Thrawn,Protoss,4481,At Eternity's Edge LE,670,L,0,4776,C-,37.4,127.2,40,14.5,71,1.05,0.26,76.6,367,0.72
+7988,2026-12-01T20:31:34Z,UpATree,Terran,4776,EU,UpATree EU,IlIlIlIlIlIl,Terran,5351,Sanctuary III LE,430,L,0,4768,C+,45.8,169.9,60,11.1,48,0.38,0.2111,89.4,328.1,0.84
+7989,2026-12-01T20:36:01Z,UpATree,Terran,4768,EU,UpATree EU,Timo,Protoss,4933,At Eternity's Edge LE,184,L,0,4750,C-,36.6,1.2,70,3.4,22,0,0.3358,90.9,277.5,0.33
