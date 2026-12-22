@@ -1,6 +1,6 @@
 # public-info
 
-Public info site for the UpATree Twitch channel: stream stats, the bot's chat commands, the timeout-with-bits rules, the stream themes, every SC2 ladder game, the files behind them, and where to find the channel elsewhere.
+Public info site for the UpATree Twitch channel: stream stats, the bot's chat commands, the timeout-with-bits rules, the stream themes, the daily goal's rewards, every SC2 ladder game, the files behind them, and where to find the channel elsewhere.
 
 Live at: **https://upatree.ca/** (the old https://damoresalvatore.github.io/public-info/ address redirects there)
 
@@ -18,6 +18,7 @@ Each section is its own page in its own folder. The home page lists them, groupe
 | `pokemon/index.html` | Pokemon: Rules (animated examples of each way to play), Pure Red (how it differs from Red), Team (the current run, with where and when each one was caught, from `pk.team` in `stats/stats.json`), Stats and Graveyard (every Pokemon lost this season, from `pk.graveyard`) tabs (`#rules`, `#play`, `#purered`, `#team`, `#stats`, `#graveyard`). Sprites, trainer pictures and the Route 3 screen live beside it. |
 | `contact/index.html` | Contact: Twitch, YouTube, Discord, Instagram and email, one card each in the platform's color. Static, no script. |
 | `themes/index.html` | Every stream theme, drawn in its own colors. |
+| `rewards/index.html` | Goals and rewards: how the daily goal works, the goals reached and still owed, and every reward by tier. |
 | `data/index.html` | Open data: every downloadable file in one list. |
 | `site.js` | The list of sections. Draws the top bar, footer sitemap and the home page cards from it. |
 | `styles.css` | All visual styling. Dark theme, purple accents, Fraunces + DM Sans + JetBrains Mono via Google Fonts. |
@@ -25,9 +26,11 @@ Each section is its own page in its own folder. The home page lists them, groupe
 | `sc2.js` | Renders the SC2 page from `sc2/`. |
 | `stats.js`, `stats.css` | Render the Stats page from `stats/stats.json`. |
 | `home-stats.js` | The home page's headline numbers and fun facts, from `stats/stats.json`. |
+| `rewards.js` | Renders the Goals and rewards page from `goals.json`. |
 | `data.js` | Renders the open data list from `sc2/index.json`. |
 | `commands.json` | Source of truth for the command list. Shape: `{ "commands": [ { "title": "!cmd", "response": "...", "type": "text", "interval": false }, ... ] }`. |
 | `themes.json` | Every theme and its colors. Copied nightly from the Overlay box's `data/themes.json` by `scripts/export-sc2.sh`, so a theme saved on stream shows here the next morning; don't edit it by hand, the next export overwrites it. |
+| `goals.json` | The outstanding daily goals and the reward list. Written on the Overlay box from its `data/dailyGoal.json`: within seconds of a goal being reached or marked completed by `scripts/push-goals.sh`, and nightly with the rest by `scripts/export-sc2.sh`, which is when changed rewards arrive. Don't edit it by hand, the next export overwrites it. Shape: `{ "outstanding": [ { "tier", "type", "target", "name", "desc", "reachedAt" }, ... ], "rewards": [ { "tier", "name", "desc" }, ... ] }`. |
 | `sc2/` | Every SC2 game as CSV and JSON (`all.*`, one `games-YYYY-MM.*` pair per month, `index.json`). Rebuilt and pushed nightly by `scripts/export-sc2.sh` on the Overlay box; don't edit the data files by hand. `sc2/index.html` is the page and is safe to edit. |
 | `og/mark.png` | The small square image link apps show beside a link to the site. See [Link previews](#link-previews). |
 | `stats/stats.json` | The summarized stats behind the Stats page and the home page facts. Rebuilt and pushed nightly by `scripts/export-stats.js` (run from `export-sc2.sh`) on the Overlay box; don't edit it by hand. |
