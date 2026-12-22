@@ -336,5 +336,122 @@
             "g": 70,
             "b": 170
         }
+    },
+    "grenadine": {
+        "main-text-color": "#e8e6df",
+        "primary-color": "#f48067",
+        "secondary-color": "#bf5640",
+        "background-bar-color": "#011f1c",
+        "gradient-dark": "#001614",
+        "gradient-light": "#0d2b28",
+        "govTheme": {
+            "r": 244,
+            "g": 83,
+            "b": 49
+        }
+    },
+    "amber": {
+        "main-text-color": "#e8e6df",
+        "primary-color": "#f99d1b",
+        "secondary-color": "#c26e00",
+        "background-bar-color": "#041c29",
+        "gradient-dark": "#02141e",
+        "gradient-light": "#082939",
+        "govTheme": {
+            "r": 249,
+            "g": 157,
+            "b": 27
+        }
+    },
+    "ochre": {
+        "main-text-color": "#e9e6df",
+        "primary-color": "#e2b540",
+        "secondary-color": "#ad8400",
+        "background-bar-color": "#0f192b",
+        "gradient-dark": "#091120",
+        "gradient-light": "#18253c",
+        "govTheme": {
+            "r": 242,
+            "g": 188,
+            "b": 48
+        }
+    },
+    "russet": {
+        "main-text-color": "#e9e6df",
+        "primary-color": "#d96629",
+        "secondary-color": "#aa4100",
+        "background-bar-color": "#181a1b",
+        "gradient-dark": "#101213",
+        "gradient-light": "#232627",
+        "govTheme": {
+            "r": 242,
+            "g": 114,
+            "b": 46
+        }
+    },
+    "willow": {
+        "main-text-color": "#ece4e0",
+        "primary-color": "#afd472",
+        "secondary-color": "#7e9f43",
+        "background-bar-color": "#181a1b",
+        "gradient-dark": "#101213",
+        "gradient-light": "#232627",
+        "govTheme": {
+            "r": 169,
+            "g": 242,
+            "b": 48
+        }
+    },
+    "corinthian": {
+        "main-text-color": "#eae5df",
+        "primary-color": "#f8b6ba",
+        "secondary-color": "#be8387",
+        "background-bar-color": "#121d0f",
+        "gradient-dark": "#0a1507",
+        "gradient-light": "#1d291a",
+        "govTheme": {
+            "r": 248,
+            "g": 124,
+            "b": 132
+        }
+    },
+    "lavender": {
+        "main-text-color": "#eae5df",
+        "primary-color": "#c0a9b3",
+        "secondary-color": "#907b84",
+        "background-bar-color": "#251220",
+        "gradient-dark": "#1a0c17",
+        "gradient-light": "#341c2e",
+        "govTheme": {
+            "r": 242,
+            "g": 121,
+            "b": 174
+        }
+    },
+    "venice": {
+        "main-text-color": "#dfe8e9",
+        "primary-color": "#62c6bf",
+        "secondary-color": "#33958f",
+        "background-bar-color": "#1a162a",
+        "gradient-dark": "#120f1f",
+        "gradient-light": "#26213a",
+        "govTheme": {
+            "r": 48,
+            "g": 242,
+            "b": 229
+        }
+    },
+    "kings-blue": {
+        "main-text-color": "#eae5df",
+        "primary-color": "#a7d4e4",
+        "secondary-color": "#759ead",
+        "background-bar-color": "#041c29",
+        "gradient-dark": "#02141e",
+        "gradient-light": "#082939",
+        "govTheme": {
+            "r": 121,
+            "g": 210,
+            "b": 242
+        }
     }
 }
