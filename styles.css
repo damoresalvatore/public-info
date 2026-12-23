@@ -1726,3 +1726,48 @@ input[type="range"]:active::-webkit-slider-thumb {
 
 .sc2-fine { margin-top: 1rem; font-size: 0.85rem; color: var(--text-mute); max-width: 70ch; }
 .sc2-fine code { font-family: var(--font-mono); font-size: 0.78rem; color: var(--pp-3); }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   GOALS AND REWARDS
+   ───────────────────────────────────────────────────────────────────────── */
+
+.goal-how { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin-bottom: 2.5rem; }
+.goal-how div { padding: 1.2rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg-card); }
+.goal-how dt { margin-bottom: 0.4rem; font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; color: var(--text-cream); }
+.goal-how dd { color: var(--text-soft); line-height: 1.55; }
+
+.goal-when { margin-top: 0.9rem; font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-mute); }
+
+.goal-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.6rem; }
+.goal-filters button { min-height: 2.75rem; padding: 0 1rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--bg-card); color: var(--text-soft); font: 500 0.92rem var(--font-body); cursor: pointer; }
+.goal-filters button:hover { border-color: var(--pp-deep); }
+.goal-filters button[aria-pressed="true"] { background: var(--pp-deep); border-color: var(--pp-1); color: var(--text-cream); }
+
+.goal-group { margin-bottom: 2.2rem; }
+.goal-group h2 { margin-bottom: 0.7rem; font-family: var(--font-display); font-size: 1.6rem; font-weight: 600; color: var(--text-cream); }
+.goal-group h2 span { margin-left: 0.5rem; font-family: var(--font-body); font-size: 0.92rem; font-weight: 400; color: var(--text-mute); }
+
+.goal-table { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; background: var(--bg-card); }
+.goal-group--owed .goal-table { border-color: var(--pp-deep); }
+.goal-table th { padding: 0.6rem 1rem; background: var(--bg-card-hi); font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.08em; text-align: left; text-transform: uppercase; color: var(--text-mute); }
+.goal-table th:nth-child(1) { width: 7rem; }
+.goal-table th:nth-child(2) { width: 17rem; }
+.goal-table th:nth-child(4) { width: 11rem; }
+.goal-table td { padding: 0.85rem 1rem; border-top: 1px solid var(--rule); vertical-align: top; line-height: 1.5; color: var(--text-soft); overflow-wrap: anywhere; }
+.goal-table .goal-name { font-weight: 700; color: var(--text-cream); }
+/* The overlay's own tier colours */
+.goal-table .goal-tier { font-weight: 700; }
+.goal-table .goal-tier--low { color: #68be8d; }
+.goal-table .goal-tier--med { color: #f8b500; }
+.goal-table .goal-tier--high { color: #e8384f; }
+
+/* On a phone each reward stacks: tier, name, description */
+@media (max-width: 40rem) {
+    .goal-table, .goal-table tbody, .goal-table tr, .goal-table td { display: block; }
+    .goal-table thead { display: none; }
+    .goal-table tr { padding: 0.8rem 1rem; }
+    .goal-table tr + tr { border-top: 1px solid var(--rule); }
+    .goal-table td { padding: 0; border: 0; }
+    .goal-table td:empty { display: none; }
+    .goal-group h2 span { display: block; margin-left: 0; }
+}

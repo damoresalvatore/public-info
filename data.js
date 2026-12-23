@@ -51,7 +51,8 @@
                 row('SC2 games', 'sc2/', `sc2/games-${m.month}.json`, `${monthLabel(m.month)}, with per-metric grades`, m.json_bytes)
             ]),
             row('Chat commands', 'commands/', 'commands.json', 'Every trigger and its reply', 0),
-            row('Stream themes', 'themes/', 'themes.json', 'Every theme with all its colors', 0)
+            row('Stream themes', 'themes/', 'themes.json', 'Every theme with all its colors', 0),
+            row('Goals and rewards', 'rewards/', 'goals.json', 'The rewards by tier, and the goals still owed', 0)
         ].join('');
         el.status.hidden = true;
         el.body.hidden = false;
