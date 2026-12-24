@@ -1,4 +1,35 @@
 {
   "outstanding": [],
-  "rewards": []
+  "rewards": [
+    {
+      "tier": "low",
+      "name": "50 Push ups",
+      "desc": "Due by the end of this stream"
+    },
+    {
+      "tier": "low",
+      "name": "Viewer Chess Games",
+      "desc": "5 Chess games vs viewers, or 5 Blitz games"
+    },
+    {
+      "tier": "low",
+      "name": "Watch one Pro Game",
+      "desc": "In addition to regular stream time, chill and watch some SC 1 or 2"
+    },
+    {
+      "tier": "med",
+      "name": "Weekend Stream",
+      "desc": "Max of 2 hours"
+    },
+    {
+      "tier": "med",
+      "name": "Backlog Game",
+      "desc": "One of: Silksong, Cyber Punk, or Read Dead. 2 Hours min."
+    },
+    {
+      "tier": "high",
+      "name": "Super Mario Sunshine Crowd Control",
+      "desc": "Cheap Crowd Control, medium cooldowns, maximum pain. At least 6 hours."
+    }
+  ]
 }
