@@ -1,14 +1,5 @@
 {
-  "outstanding": [
-    {
-      "tier": "low",
-      "type": "money",
-      "target": 16,
-      "name": "Viewer Chess Games",
-      "desc": "5 Chess games vs viewers, or 5 Blitz games",
-      "reachedAt": "2026-12-24T20:38:37.369Z"
-    }
-  ],
+  "outstanding": [],
   "rewards": [
     {
       "tier": "low",
